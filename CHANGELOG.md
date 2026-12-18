@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
+
 ## 1.0.0
 
 - Start Stackline maintenance of the documented upstream API.
